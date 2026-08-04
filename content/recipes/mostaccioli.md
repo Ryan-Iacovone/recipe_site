@@ -1,18 +1,22 @@
 ---
 title: Mostaccioli
 tags: [Italian, Dinner]
-date: 2026-02-21
+date: 2026-08-03
 cook_time_minutes: 60
 ---
 
 ## Ingredients
 - 1 lb penne noodles
-- ½ lb ground beef
-- 1-24 oz Prego sauce
-- 8 ozs (2 cups) shredded mozzarella cheese
-- Red and/or green peppers, chopped (optional)
-- Pepper, onion (optional)
+- ¼ lb ground beef
+- ¼ lb spicy or sweet italian sausage
+- 24 oz Prego sauce
+- 8 oz (2 cups) shredded mozzarella cheese
 
 ## Instructions
 
-Cook noodles as directed. Drain. Brown ground beef. Drain beef, if necessary. Add peppers, if desired, to beef mixture and cook for several minutes. Place ground beef mixture in large bowl. Add cheese to ground beef mixture and mix together. Add sauce to beef mixture and mix together. Add noodles to desired consistency. Put in 8"x8" baking pan (or 9x13 pan if using all noodles). Cover baking pan with aluminum foil. Bake at 350° for 30 minutes. Remove aluminum foil from top of baking pan. Stir and bake until bubbly around 10 minutes.
+1. Cook noodles as directed. Drain. 
+2. Brown ground beef. Drain. Add pepers here if desired.
+3. Add cheese, sauce, and ground beef to large mixing biowl and stir until throughly mixed. Add noodles to desired consistency.
+4. Dump mixture into 9x13 baking pan. Or use smaller pan if using less noddles. 
+5. Cover baking pan with aluminum foil. Bake at 350° for 30 minutes. 
+6. Remove aluminum foil from top of baking pan. Stir and bake until bubbly around 10 minutes.

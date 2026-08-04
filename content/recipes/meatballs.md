@@ -1,7 +1,7 @@
 ---
 title: Spaghetti & Meatballs
 tags: [Italian, Dinner]
-date: 2026-07-16
+date: 2026-08-03
 cook_time_minutes: 30
 ---
 
@@ -13,7 +13,7 @@ cook_time_minutes: 30
 - ½ tsp pepper
 - 1 tsp Mrs. Dash seasoning (Italian or Garlic & Herbs)
 - ⅓ cup parmesan cheese
-- 2-24 oz Prego spaghetti sauce
+- 24 oz Prego spaghetti sauce
 - Cooking spray
 - 16oz thin spaghetti 
 

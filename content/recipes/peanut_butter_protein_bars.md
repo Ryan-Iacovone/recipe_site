@@ -1,34 +1,28 @@
 ---
 title: Peanut Butter Protein Bars
 tags: [American, Snack]
-date: 2026-05-08
-cook_time_minutes: 20
+date: 2026-08-03
+cook_time_minutes: 15
 ---
 
 ## Ingredients
-- ¾ cup creamy peanut butter
-- ⅓ cup honey
-- 2 tablespoons melted butter
-- 2 cups old fashioned rolled oats
-- ½ cup vanilla protein powder
-- 3 tablespoons flaxseed meal
-- ¼ teaspoon ground cinnamon
-- ¼ teaspoon kosher salt
-- ⅓ cup mini chocolate chips
+- ¾ cup natural creamy peanut butter
+- ¼ cup honey 
+- 1 tablespoon melted butter or vegetable oil
+- 1 teaspoon vanilla
+- ⅓ cup ground flaxseed meal
+- ½ cup protein powder
+- 2.5 ounces 85% dark chocolate bar
 
 ## Instructions
 
-1. Line an 8×8 or 9×9 inch baking pan with parchment paper, leaving an overhang on two sides like handles.
-2. Place the peanut butter, honey, and coconut oil in a medium heatproof bowl. Set the bowl over a saucepan of simmering water over medium heat. Do not let the water boil, and make sure the water does not touch the bottom of the bowl. Stir and heat until the mixture is smoothly combined. Remove the bowl from the saucepan and turn off the heat.
-3. Add the oats, protein powder, flaxseed, cinnamon, and salt to the peanut butter mixture. Stir to combine. The mixture will seem very dry at first but will come together as you stir. It won't be sticky but should hold together when pressed.
-4. Fold in the chocolate chips. If the mixture is still warm, refrigerate for a few minutes before folding in to prevent the chocolate from melting.
-5. Press evenly into the prepared pan and refrigerate for 1 hour or until firm.
-6. Lift the bars from the pan using the parchment handles and transfer to a cutting board. Slice into bars as desired.
+1. In a medium bowl mix together peanut butter, honey, butter/oil, and vanilla until smooth. Add in ground flaxseed meal and protein powder. Use a spoon to mix together until you can't anymore, then use clean hands to help work together. The batter should be similar to cookie dough.
+2. Press into an 8x4 inch pan lined with parchment paper.
+3. Make the chocolate layer by adding 2.5 ounces of dark chocolate to a small saucepan and melting in microwaver until completely smooth. Pour the melted chocolate over the peanut butter layer and tilt the pan so that the chocolate covers the peanut butter layer entirely.
+4. Place in the fridge for 30 minutes to 1 hour before slicing into 10 bars or squares. Store covered in the fridge until ready to eat. Bars will keep for up to two weeks in fridge.
 
 ## Notes
 
-- **To store**: Store at room temperature for up to 1 week.
-- **To freeze**: Keep in the freezer for up to 3 months. Wrap individually and remove as needed.
-- **Peanut butter**: Consistency will vary by brand. Add a tablespoon or two of extra oats if too loose. If too dry, add additional peanut butter, honey, or water 1 tablespoon at a time until bars hold together easily.
+- If the batter feels too dry, add ½–1 tablespoon of additional melted oil/butter.
 
-[Peanut Butter Protein Bars Orig Recipes](https://www.wellplated.com/peanut-butter-protein-bars/)
+[No Bake Chocolate Peanut Butter Protein Bars Orig Recipe](https://www.ambitiouskitchen.com/peanut-butter-cup-protein-bars/)

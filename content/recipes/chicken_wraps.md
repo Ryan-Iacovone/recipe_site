@@ -1,7 +1,7 @@
 ---
 title: Chicken Wraps
 tags: [American, Dinner]
-date: 2026-11-01
+date: 2026-12-11
 cook_time_minutes: 25
 ---
 
@@ -11,16 +11,20 @@ cook_time_minutes: 25
 - Flour
 - 2 tablespons butter or egg
 - 8 taco size tortillas
-- 2 cups colby jack cheese
+- Colby jack cheese
 - Lettuce
 - Ranch
 
 ## Instructions
-1. Pound chicken. 
-2. Cut chicken into strips or nuggets. 
-3. Assemble 3 bowls of butter/egg, flour, and breadcrumbs.
-3. Dip chicken in bowl of melted butter or egg. 
-4. Coat chicken in thin layer of flour. 
-5. Dip chicken layer of breadcrumbs. 
-6. Place chicken on baking sheet and bake in over at 450° for 7 minutes, flip, then cook for an additional 6 minutes or until internal temp reaches 165*.
-7. Assemble wraps with chicken, cheese, lettuce, and ranch and serve!
+1. Assemble 3 bowls: 
+    - Breadcrumbs and parmesan 
+    - Flour 
+    - Melted butter or egg   
+2. Pound and cut chicken to ensure all pieces are evenly sized.  
+3. Dip chicken in butter/egg. 
+4. Coat chicken in flour.
+5. Roll chicken in breadcrumbs.
+6. Place chicken on baking sheet. 
+7. If doing small chicken nuggets: Bake in over at 450° for 6 minutes, then flip chicken.
+8. Bake chicken for an additional 3 minutes or until internal temp hits 165*. 
+9. Assemble wraps with chicken, cheese, lettuce, and ranch and serve!

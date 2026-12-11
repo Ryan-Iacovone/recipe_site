@@ -1,7 +1,7 @@
 ---
 title: Beef Enchiladas
 tags: [Mexican, Dinner]
-date: 2026-05-31
+date: 2026-12-11
 cook_time_minutes: 30
 ---
 
@@ -17,6 +17,11 @@ cook_time_minutes: 30
 
 ## Instructions
 
-Brown ground beef. Drain. Stir in ½ cup of enchilada sauce and green chiles. Simmer for 2–3 minutes. Spread ½ cup enchilada sauce in bottom of 13x9" pan. Spread ¼ cup beef mixture down center of each tortilla, spread beans, sprinkle with cheese. Wrap tortilla tightly around filling, placing seam down in baking pan. Top with remaining enchilada sauce. Sprinkle with remaining cheese.
-
-Bake 10–15 minutes at 375° until bubbly.
+1. Brown ground beef. Drain. 
+2. Stir in ½ cup of enchilada sauce and green chiles. Simmer for more 2–3 minutes. 
+3. Spread ½ cup enchilada sauce in bottom of 13x9" pan. 
+4. On center of each tortilla spread beans, ¼ cup of beef mixture, and sprinkle cheese. 
+5. Wrap tortilla tightly around filling, placing seam down in baking pan. 
+6. Drizzle remaining enchilada sauce on top of enchiladas in 13x9" pan.   
+7. Top with remaining cheese.
+8. Bake 10–15 minutes at 375° until bubbly.

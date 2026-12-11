@@ -1,7 +1,7 @@
 ---
 title: Chicken Parmesan
 tags: [Italian, Dinner]
-date: 2026-11-01
+date: 2026-12-11
 cook_time_minutes: 45
 ---
 
@@ -13,18 +13,20 @@ cook_time_minutes: 45
 - ¼ cup grated Parmesan cheese
 - ¾ cup mozzarella cheese
 - Spaghetti sauce
-- Cooking spray
 - Spaghetti noodles
 
 ## Instructions
-1. Assemble 3 bowls: A. Breadcrumbs and parmesan B. Flour C. Melted butter or egg   
-2. Pound chicken to ensure all pieces are evenly thick.  
+1. Assemble 3 bowls: 
+    - Breadcrumbs and parmesan 
+    - Flour 
+    - Melted butter or egg   
+2. Pound and cut chicken to ensure all pieces are evenly sized.  
 3. Dip chicken in butter/egg. 
-4. Then coat chicken in flour.
-5. Coat chicken in breadcrumbs.
-6. Place chicken on parchment paper lined baking sheet. Spray top of chicken with cooking spray? 
-7. Cook pasta as box directs
-8. If doing small chicken strips: Bake in over at 450° for 7 minutes, flip chicken.
-9. Cook chicken for an additional 3 minutes or until internal temp hits 165*, then sprinkle mozzarella and cook until cheese is melt   
-10. If doing full chicken breats, idk cook until meat thermometer says it's good then write down that time as estimate :)
+4. Coat chicken in flour.
+5. Roll chicken in breadcrumbs.
+6. Place chicken on baking sheet. 
+7. A little before chicken goes into oven, start pasta.  
+8. If doing small chicken nuggets: Bake in over at 450° for 6 minutes, then flip chicken.
+9. Bake chicken for an additional 3 minutes or until internal temp hits 165*. 
+10. Then sprinkle mozzarella and cook until cheese is melted (~1 minute).   
 11. Serve chicken and pasta together! 
